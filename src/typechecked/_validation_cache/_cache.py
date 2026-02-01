@@ -5,10 +5,8 @@ from collections import OrderedDict
 from collections.abc import Hashable
 from typing import Any
 
-from .._exceptions import TypeCheckError
 from ._cache_entry import CacheEntry, ObjectWrapper
 from ._cache_key import CacheKey
-from ._error_tags import ValidationCacheErrorTag
 
 log = logging.getLogger(__name__)
 

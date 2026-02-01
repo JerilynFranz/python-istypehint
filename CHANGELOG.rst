@@ -2,6 +2,11 @@
 TypeChecked Changelog
 =====================
 
+0.11.1 (2026-01-31)
+===================
+- Put py.typed file in src/typechecked to ensure proper packaging for PEP 561 compliance.
+- Removed unused imports from _validation_cache/_cache.py to clean up the codebase.
+
 0.11.0 (2026-01-09)
 ===================
 

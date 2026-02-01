@@ -149,6 +149,7 @@ commands = [
 
 [tool.mypy]
 exclude = ["venv"]
+mypy_path = "tests,src"
 
 [tool.tox.env.docs]
 # This environment is self-contained and does NOT inherit from basetest.
